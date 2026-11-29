@@ -354,7 +354,7 @@ urls.append(sector(
     [('Nutricionistas', 'reservas-online-nutricionistas.html'), ('Psicólogos', 'reservas-online-psicologos.html'), ('Peluquerías', 'reservas-online-peluquerias.html')],
     extra='''
         <div class="seo-note">
-            <p><strong>Un sistema de reservas para fisioterapia gratis, de verdad.</strong> El plan Gratis es para siempre: hasta 30 reservas al mes, 1 usuario y sin tarjeta de crédito. Te registras, configuras tus sesiones y empiezas a recibir citas; si tu clínica crece, puedes pasar a un plan de pago cuando quieras. Consulta los <a href="/planes.html">planes y precios</a>.</p>
+            <p><strong>Un sistema de reservas para fisioterapia gratis, de verdad.</strong> El plan Gratis es para siempre: hasta 30 reservas al mes, 1 usuario y sin tarjeta de crédito. Te registras, configuras tus sesiones y empiezas a recibir citas; si tu clínica crece, puedes pasar a un plan de pago cuando quieras. Consulta los <a href="/planes.html">planes y precios</a>. ¿Estás comparando opciones? Lee <a href="/blog/sistema-reservas-gratis-fisioterapeutas.html">qué debe tener un sistema de reservas gratis para fisioterapeutas</a>.</p>
         </div>
         <div class="seo-note">
             <p><strong>Pacientes de mantenimiento.</strong> Si tienes pacientes que vuelven con regularidad, puedes premiarlos con la <a href="/tarjeta-fidelizacion-digital.html">tarjeta de fidelización digital</a>: por ejemplo, un descuento en la sesión número 10. Cuenta las sesiones que marcas como completadas.</p>
@@ -634,7 +634,7 @@ ARTICLES.append(('como-reducir-citas-no-presentadas',
                 <li>En cada reserva hay un <strong>botón de WhatsApp</strong> que abre el mensaje ya escrito; lo envías tú con un toque (el envío automático es solo por email).</li>
             </ul>
         </div>
-        <p>¿Tienes un negocio concreto? Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías</a>, <a href="/reservas-online-nutricionistas.html">nutricionistas</a>, <a href="/reservas-online-psicologos.html">psicólogos</a> o <a href="/reservas-online-fisioterapeutas.html">fisioterapeutas</a>.</p>
+        <p>¿Tienes un negocio concreto? Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías</a>, <a href="/reservas-online-nutricionistas.html">nutricionistas</a>, <a href="/reservas-online-psicologos.html">psicólogos</a> o <a href="/reservas-online-fisioterapeutas.html">fisioterapeutas</a>. Si tienes consulta de fisio, mira también el <a href="/blog/sistema-reservas-gratis-fisioterapeutas.html">sistema de reservas gratis para fisioterapeutas</a>.</p>
         <p>¿Se acerca diciembre? Tienes más ideas en la guía <a href="/blog/llenar-agenda-navidad-peluquerias-estetica.html">cómo llenar la agenda en Navidad</a>.</p>''', '2026-11-24'))
 
 ARTICLES.append(('mensaje-recordatorio-cita-plantillas',
@@ -824,6 +824,69 @@ ARTICLES.append(('llenar-agenda-navidad-peluquerias-estetica',
 
         <h2>Dónde encaja StickyWork</h2>
         <p>Si quieres que tus clientes reserven solos, con recordatorio automático por email el día antes y una tarjeta de fidelización digital, puedes probarlo con el <strong>plan Gratis</strong> (hasta 30 reservas al mes, 1 usuario y sin tarjeta). Para un mes de mucho movimiento, el plan Profesional da reservas ilimitadas y 3 usuarios, y las 50 primeras plazas lo tienen a <strong>precio fundador: 25 €/mes para siempre</strong> (cuando se llenen las plazas, los nuevos pagarán 39 €/mes). Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías y centros de estética</a> o prueba la <a href="/demo.html">demo</a>.</p>'''))
+
+ARTICLES.append(('sistema-reservas-gratis-fisioterapeutas',
+  'Sistema de reservas gratis para fisioterapeutas | StickyWork',
+  'Qué debe tener un sistema de reservas para una consulta de fisioterapia, cómo elegir uno gratis y en qué fijarte antes de pagar. Checklist y ejemplos.',
+  'Sistema de reservas gratis para fisioterapeutas: qué debe tener y cómo elegir',
+  '2026-11-29', 7, '''        <p>Si buscas un <strong>sistema de reservas gratis para tu consulta de fisioterapia</strong>, lo más probable es que estés llevando la agenda entre llamadas, WhatsApp y un cuaderno. Funciona hasta que un día se solapan dos pacientes o pasas la tarde respondiendo "¿tienes hueco el jueves?". Aquí tienes qué necesita de verdad una consulta de fisio, qué mirar en la letra pequeña de un plan gratuito y cómo ponerlo en marcha en una tarde.</p>
+
+        <h2>Qué necesita un fisio de un sistema de reservas</h2>
+        <p>Una consulta de fisioterapia no tiene las mismas necesidades que una peluquería. Hay sesiones de duración distinta (primera valoración, sesión de seguimiento, punción seca), pacientes que vuelven cada semana durante semanas y mucho paciente que olvida la cita porque la reservó hace días. Un buen sistema debería cubrir, como mínimo:</p>
+        <ul>
+            <li><strong>Reserva online 24 horas</strong> desde un enlace que puedas poner en Instagram, Google y WhatsApp, sin que el paciente tenga que crearse una cuenta.</li>
+            <li><strong>Servicios con su propia duración</strong>: que una valoración inicial ocupe más tiempo en la agenda que una sesión de seguimiento.</li>
+            <li><strong>Recordatorio automático</strong> antes de la cita, con una forma fácil de cancelar o cambiar la hora.</li>
+            <li><strong>Citas repetidas</strong>: pautar varias sesiones seguidas (por ejemplo, una por semana) sin crearlas una a una.</li>
+            <li><strong>Mover una cita avisando al paciente</strong>, porque en fisio los cambios de agenda son constantes.</li>
+            <li><strong>Lista de pacientes</strong> y la posibilidad de llevártela si algún día cambias de herramienta.</li>
+            <li><strong>Funcionar bien en el móvil</strong>, tanto para el paciente como para ti.</li>
+        </ul>
+
+        <h2>Qué mirar en un plan gratuito antes de decidirte</h2>
+        <p>Casi todos los programas de citas ofrecen algo gratis, pero "gratis" puede significar cosas muy distintas. Antes de volcar tu agenda, comprueba:</p>
+        <ol>
+            <li><strong>Límite de reservas al mes.</strong> Si tienes 20 pacientes con dos sesiones al mes, te pasas de largo rápido. Cuenta tus citas reales, no las que te gustaría tener.</li>
+            <li><strong>Número de usuarios.</strong> Si trabajas con un compañero o con recepción, que el plan gratuito sea de un solo usuario puede ser un problema.</li>
+            <li><strong>Qué funciones se cobran aparte.</strong> A veces el recordatorio es lo primero que queda fuera del plan gratuito, y es justo lo que más huecos evita.</li>
+            <li><strong>Comisiones por reserva.</strong> Algunas plataformas cobran por cada cliente nuevo que llega por su marketplace. Pregúntalo antes.</li>
+            <li><strong>Datos de pacientes.</strong> Te pedirán nombre, teléfono y email, y eso es información personal: comprueba que el proveedor cumple el RGPD y que tú puedes dar de baja o borrar datos.</li>
+            <li><strong>Facilidad para salir.</strong> Si no puedes llevarte tu lista de clientes, estás atado a la herramienta.</li>
+        </ol>
+        <p>Un detalle importante: ningún sistema de reservas sustituye al programa de gestión clínica. Si necesitas historia clínica, informes o facturación, eso se sigue haciendo con tu software sanitario; el sistema de reservas se ocupa solo de que el paciente encuentre hueco y no se olvide de venir.</p>
+
+        <h2>Cómo organizar tus servicios de fisioterapia</h2>
+        <p>La mayor parte del trabajo está en definir bien lo que ofreces. Algunas pautas:</p>
+        <ul>
+            <li><strong>Separa la primera visita del seguimiento.</strong> La valoración inicial suele necesitar más tiempo y más preparación; mézclala con las sesiones normales y tendrás la agenda descuadrada.</li>
+            <li><strong>No crees un servicio por cada técnica.</strong> Cuantas más opciones, más dudas en el paciente. Con cuatro o cinco servicios claros basta: valoración, sesión de fisioterapia, sesión de suelo pélvico o deportiva, etc., según lo que hagas.</li>
+            <li><strong>Pon la duración real, incluida la preparación.</strong> Si entre un paciente y otro necesitas cinco minutos para recoger la camilla, súmalos a la duración del servicio.</li>
+            <li><strong>Describe en una frase qué incluye</strong> y si hay que traer algo (ropa cómoda, informes o pruebas).</li>
+        </ul>
+
+        <h2>Los tres huecos que más dinero se llevan en fisio</h2>
+        <h3>1. La segunda y la tercera sesión</h3>
+        <p>El paciente que sale de la primera visita sin cita para la siguiente es el que más fácilmente abandona el tratamiento. Reserva la siguiente sesión antes de que salga por la puerta, o pauta varias de una vez si tu sistema permite citas repetidas.</p>
+        <h3>2. El olvido</h3>
+        <p>Muchas ausencias son simples olvidos de pacientes que reservaron hace una semana. Un recordatorio el día antes, con un enlace para cancelar o cambiar, convierte parte de esas ausencias en huecos que aún puedes ocupar. Hay plantillas listas en <a href="/blog/mensaje-recordatorio-cita-plantillas.html">recordatorio de cita: plantillas para copiar</a>, con un texto pensado para fisioterapia. Si te preocupa el tema en general, lee también la guía para <a href="/blog/como-reducir-citas-no-presentadas.html">reducir los no shows</a>.</p>
+        <h3>3. Los cambios de última hora</h3>
+        <p>Cuando mueves una cita, el paciente tiene que enterarse. Hacerlo a mano, por llamada, consume tiempo. Si el sistema avisa por email del cambio, tú solo mueves la cita.</p>
+
+        <h2>Cómo ponerlo en marcha en una tarde</h2>
+        <ol>
+            <li><strong>Apunta tus servicios y duraciones</strong> en un papel antes de abrir ninguna herramienta.</li>
+            <li><strong>Define tu horario semanal</strong> real, incluido el descanso.</li>
+            <li><strong>Haz una reserva de prueba</strong> desde tu móvil, como si fueras un paciente, y revisa los emails que recibe.</li>
+            <li><strong>Publica el enlace</strong> en la bio de Instagram, en tu perfil de Google y en el mensaje de bienvenida de WhatsApp. Aquí tienes cómo hacerlo: <a href="/blog/boton-reservas-instagram-google-whatsapp.html">enlace de reservas en Instagram, Google y WhatsApp</a>.</li>
+            <li><strong>Avisa a tus pacientes habituales</strong> de que ya pueden reservar online, y deja el teléfono para quien lo prefiera.</li>
+            <li><strong>Imprime un QR</strong> para la recepción con el <a href="/herramientas/generador-qr-reservas.html">generador de QR para reservas</a>.</li>
+        </ol>
+
+        <h2>Qué ofrece StickyWork a una consulta de fisioterapia</h2>
+        <p>StickyWork es un sistema de reservas pensado para negocios con cita previa, y tiene un plan <strong>Gratis</strong> sin tarjeta: hasta 30 reservas al mes y 1 usuario. Incluye la página de reservas con tus servicios (cada uno con su duración y precio), el email de confirmación y el recordatorio automático el día antes con botón para cancelar o cambiar la cita, la opción de repetir una cita (por ejemplo, semanal), mover una cita avisando al paciente y la exportación de tu lista de clientes a CSV.</p>
+        <p>Lo que no hace: no envía WhatsApp ni SMS automáticos (el botón de WhatsApp abre el mensaje ya escrito y lo envías tú), no cobra online ni lleva historia clínica. Si tu consulta crece, el plan Profesional (reservas ilimitadas y 3 usuarios) cuesta 39 €/mes, y las 50 primeras plazas lo tienen a <strong>25 €/mes para siempre</strong>. Puedes verlo funcionando en la <a href="/demo.html">demo</a> y revisar todos los detalles en la página de <a href="/reservas-online-fisioterapeutas.html">reservas online para fisioterapeutas</a>.</p>
+        <p>¿Comparas con otras plataformas? Tenemos las comparativas con <a href="/alternativa-booksy.html">Booksy</a> y <a href="/alternativa-fresha.html">Fresha</a>.</p>''', '2026-11-29'))
+
 
 for a in ARTICLES:
     urls.append(article(*a))
