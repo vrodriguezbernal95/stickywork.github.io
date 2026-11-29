@@ -637,6 +637,7 @@ ARTICLES.append(('como-reducir-citas-no-presentadas',
                 <li>En cada reserva hay un <strong>botón de WhatsApp</strong> que abre el mensaje ya escrito; lo envías tú con un toque (el envío automático es solo por email).</li>
             </ul>
         </div>
+        <p>Para montar el recordatorio paso a paso (canales, horario y cancelaciones), lee <a href="/blog/recordatorio-citas-automatico.html">recordatorio de citas automático: cómo configurarlo y qué incluir</a>.</p>
         <p>¿Tienes un negocio concreto? Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías</a>, <a href="/reservas-online-nutricionistas.html">nutricionistas</a>, <a href="/reservas-online-psicologos.html">psicólogos</a> o <a href="/reservas-online-fisioterapeutas.html">fisioterapeutas</a>. Si tienes consulta de fisio, mira también el <a href="/blog/sistema-reservas-gratis-fisioterapeutas.html">sistema de reservas gratis para fisioterapeutas</a>.</p>
         <p>¿Se acerca diciembre? Tienes más ideas en la guía <a href="/blog/llenar-agenda-navidad-peluquerias-estetica.html">cómo llenar la agenda en Navidad</a>.</p>''', '2026-11-24'))
 
@@ -715,6 +716,7 @@ ARTICLES.append(('mensaje-recordatorio-cita-plantillas',
         <h2>Cómo automatizarlo con StickyWork</h2>
         <p>Si no quieres estar pendiente de enviar mensajes uno a uno, StickyWork manda cada mañana un <strong>recordatorio automático por email</strong> a los clientes que tienen cita al día siguiente, con un botón para cancelar o cambiar la hora. Además, cada reserva tiene un botón de WhatsApp que abre el mensaje ya escrito con los datos de la cita; <strong>lo envías tú</strong> pulsando enviar, porque los WhatsApp y los SMS no se mandan automáticamente. Puedes ver cómo se ve en la <a href="/demo.html">demo</a>.</p>
         <p>Y si quieres ir más allá del recordatorio, lee nuestra guía para <a href="/blog/como-reducir-citas-no-presentadas.html">reducir los no shows</a>: política de cancelación, confirmación y cómo rellenar huecos.</p>
+        <p>¿Quieres saber qué canal elegir, cuándo enviarlo y cómo medir resultados? Lee <a href="/blog/recordatorio-citas-automatico.html">recordatorio de citas automático: cómo configurarlo y qué incluir</a>.</p>
         <p>¿Se acerca diciembre? Tienes más ideas en la guía <a href="/blog/llenar-agenda-navidad-peluquerias-estetica.html">cómo llenar la agenda en Navidad</a>.</p>'''))
 
 ARTICLES.append(('boton-reservas-instagram-google-whatsapp',
@@ -948,6 +950,118 @@ ARTICLES.append(('programa-citas-peluqueria-gratis',
         <p>Si en tu local trabajáis varias personas, puedes indicar cuántas citas aceptas a la vez en la misma hora y dar usuario de acceso al panel a tu equipo. El plan Profesional (reservas ilimitadas, 3 usuarios y sin la marca) cuesta 39 €/mes, y las 50 primeras plazas lo tienen a <strong>25 €/mes para siempre</strong> mientras mantengan el plan. El Premium, con hasta 10 usuarios, cuesta 79 €/mes. Los planes de pago tienen 7 días de prueba. Para que vuelvan, puedes montar una <a href="/tarjeta-fidelizacion-digital.html">tarjeta de fidelización digital</a> por visitas.</p>
         <p>Lo que no hace, para que no te lleves sorpresas: no envía WhatsApp ni SMS automáticos (el botón de WhatsApp abre el mensaje ya escrito y lo envías tú; lo automático es el email), no cobra online ni señales, no tiene app nativa (se usa desde el navegador) y el cliente no elige con qué profesional reserva: las citas entran en una agenda común. Si lo que necesitas es que cada clienta escoja a su peluquera, o cobrar por adelantado, quizá te encaje mejor otra herramienta.</p>
         <p>Puedes verlo funcionando en la <a href="/demo.html">demo</a> y ver todos los detalles en la página de <a href="/reservas-online-peluquerias.html">reservas online para peluquerías</a>.</p>''', '2026-11-29'))
+
+ARTICLES.append(('recordatorio-citas-automatico',
+  'Recordatorio de citas automático: cómo configurarlo | StickyWork',
+  'Cómo montar un recordatorio de citas automático: qué automatizar, email, SMS o WhatsApp, cuándo enviarlo, cancelaciones y cómo medir si reduce ausencias.',
+  'Recordatorio de citas automático: cómo configurarlo y qué incluir',
+  '2026-11-29', 9, '''        <p>Si cada tarde te toca abrir la agenda y escribir a los clientes del día siguiente, tarde o temprano un día se te olvida, y justo ese día falta alguien. Un <strong>recordatorio de citas automático</strong> hace ese trabajo por ti, siempre a la misma hora y sin que tengas que acordarte. Esta guía no va de qué texto escribir (para eso tienes las <a href="/blog/mensaje-recordatorio-cita-plantillas.html">plantillas de mensaje de recordatorio</a>), sino de cómo montar el sistema: qué se puede automatizar y qué no, por qué canal enviarlo, cuándo, qué hacer con quien cancela y cómo comprobar que funciona.</p>
+
+        <h2>Qué se puede automatizar y qué conviene hacer a mano</h2>
+        <p>Un recordatorio automático es un mensaje que sale solo, a partir de los datos de la reserva, unas horas antes de la cita. Para que funcione bien tiene que cubrir tres cosas sin que intervengas:</p>
+        <ul>
+            <li><strong>Saber a quién escribir y cuándo</strong>: lee las citas del día siguiente y las que siguen vigentes.</li>
+            <li><strong>Rellenar los datos</strong>: nombre, día, hora, servicio y dirección salen de la propia reserva.</li>
+            <li><strong>Dar una salida</strong>: un enlace para cancelar o cambiar la hora, sin tener que llamar.</li>
+        </ul>
+        <p>Lo que sí suele merecer atención manual:</p>
+        <ul>
+            <li><strong>Pedir confirmación expresa</strong> ("responde SÍ para mantener tu cita") a clientes que ya han faltado o en citas muy largas o caras. Es una conversación, no un aviso.</li>
+            <li><strong>Reorganizar la agenda</strong> cuando alguien cancela: llamar a quien estaba en lista de espera, por ejemplo.</li>
+            <li><strong>Casos delicados</strong>, como un cliente que lleva varias faltas o una cita de primera visita con indicaciones especiales.</li>
+        </ul>
+        <p>La idea es sencilla: automatiza el aviso general y reserva tu tiempo para las excepciones.</p>
+
+        <h2>Email, SMS o WhatsApp: ventajas, inconvenientes y coste</h2>
+        <p>No hay un canal perfecto. Depende de tus clientes, del volumen de citas y de cuánto quieras pagar por mensaje.</p>
+
+        <h3>Email</h3>
+        <ul>
+            <li><strong>Ventajas:</strong> no tiene coste por mensaje, admite un botón para cancelar o cambiar la cita y cabe todo el detalle (dirección, indicaciones previas).</li>
+            <li><strong>Inconvenientes:</strong> hay gente que lo mira poco y a veces acaba en la carpeta de spam. Funciona mejor con clientes que reservan online, porque ya han dado un email que usan.</li>
+        </ul>
+
+        <h3>SMS</h3>
+        <ul>
+            <li><strong>Ventajas:</strong> llega a cualquier móvil y se suele ver enseguida, sin depender de una app.</li>
+            <li><strong>Inconvenientes:</strong> normalmente se paga por mensaje (los proveedores de SMS cobran por envío, así que cuanto más crece la agenda, más pagas), no admite formato y los enlaces largos dan desconfianza.</li>
+        </ul>
+
+        <h3>WhatsApp</h3>
+        <ul>
+            <li><strong>Ventajas:</strong> es donde tus clientes ya están y donde más rápido contestan.</li>
+            <li><strong>Inconvenientes:</strong> el envío totalmente automático exige usar la API oficial de WhatsApp Business a través de un proveedor, con plantillas aprobadas, cuotas y condiciones que cambian. Para un negocio pequeño suele ser más complicado y caro de lo que parece. Muchos negocios lo resuelven enviando el mensaje a mano, con una plantilla preparada.</li>
+        </ul>
+
+        <h3>Qué combinación suele funcionar</h3>
+        <p>Para un negocio pequeño, lo más práctico es un <strong>email automático</strong> para todas las citas, que no te cuesta tiempo ni dinero, y un <strong>WhatsApp manual</strong> solo cuando tiene sentido: la cita del día siguiente de un cliente que suele fallar, una cita de mucho valor o alguien que no ha abierto el email. Así cubres a todos sin dedicar la tarde a escribir mensajes.</p>
+
+        <h2>Cuándo enviar el recordatorio</h2>
+        <p>La regla general es <strong>el día antes</strong>, por la mañana. Da tiempo al cliente a avisar de que no puede ir y a ti te deja margen para ofrecer ese hueco a otra persona. Algunas pautas:</p>
+        <ul>
+            <li><strong>Evita la noche y los domingos</strong> para citas de primera hora del lunes: no es agradable y nadie contesta.</li>
+            <li><strong>Un aviso con una semana de antelación</strong> se olvida; uno pocas horas antes no deja reorganizar nada.</li>
+            <li><strong>Citas reservadas con mucha antelación</strong>: si pasan semanas entre la reserva y la cita, el recordatorio del día antes es lo que recupera la cita de la memoria del cliente.</li>
+            <li><strong>Si el cliente reserva para mañana mismo</strong>, el recordatorio del día antes ya no llega a tiempo: su email de confirmación hace de recordatorio.</li>
+        </ul>
+
+        <h2>Qué incluir en un recordatorio automático</h2>
+        <p>Los textos concretos, por canal y por sector, los tienes en el artículo de plantillas. Aquí lo que importa es que el mensaje lleve, sin que tengas que escribirlo cada vez:</p>
+        <ol>
+            <li>El nombre del cliente, el servicio, el día y la hora.</li>
+            <li>La dirección del local o el enlace de la videollamada.</li>
+            <li><strong>Una forma fácil de cancelar o cambiar la cita</strong>: es lo que convierte una ausencia en un hueco libre.</li>
+            <li>Cómo contactar contigo si hay dudas.</li>
+        </ol>
+        <p>Y lo que no debe llevar: datos de salud, el motivo de la consulta ni nada que no quieras que lea otra persona si ve la pantalla del móvil.</p>
+
+        <h2>Qué pasa si el cliente quiere cancelar o cambiar la cita</h2>
+        <p>Es la parte que más se descuida. Un recordatorio que solo dice "te esperamos" y nada más obliga al cliente a buscar tu teléfono, llamar en horario de apertura o escribirte, y mucha gente lo deja pasar. Dos opciones:</p>
+        <ul>
+            <li><strong>Un enlace de gestión en el propio recordatorio.</strong> El cliente cancela o elige otra hora en un par de toques. Si cancela, el hueco queda libre al instante para que lo coja otra persona.</li>
+            <li><strong>Un teléfono o un WhatsApp de contacto</strong>, si no tienes enlace. Funciona, pero depende de que tú contestes a tiempo.</li>
+        </ul>
+        <p>Si en tu negocio hay política de cancelación (por ejemplo, 24 horas), menciónala en el recordatorio con una frase corta y amable. Para redactarla tienes pautas en la guía de <a href="/blog/como-reducir-citas-no-presentadas.html">cómo reducir los no shows</a>.</p>
+
+        <h2>Cómo evitar que el recordatorio llegue a quien ya canceló</h2>
+        <p>Pocas cosas dan peor imagen que recordarle a un cliente una cita que canceló ayer, o que cambió a otro día. Para evitarlo, el sistema tiene que cumplir tres reglas:</p>
+        <ol>
+            <li><strong>Solo recordar citas vigentes.</strong> Las canceladas no entran en el envío.</li>
+            <li><strong>Marcar cada recordatorio como enviado</strong>, para no mandar dos veces el mismo.</li>
+            <li><strong>Volver a enviarlo si cambia la fecha o la hora.</strong> Si mueves una cita, el recordatorio de la nueva fecha tiene que salir también, no el de la antigua.</li>
+        </ol>
+        <p>Si usas una herramienta, pregunta o prueba estos tres casos antes de fiarte: reserva una cita de prueba, cancélala y comprueba que no te llega el aviso; muévela y comprueba que llega el de la nueva fecha. Si lo envías tú a mano, revisa antes de pulsar enviar que la cita sigue en la agenda.</p>
+
+        <h2>Normativa básica: pedir teléfono y email solo para la cita</h2>
+        <p>Para recordar una cita necesitas el email o el teléfono del cliente, y eso son datos personales. Sin entrar en letra pequeña legal (ante dudas, consulta a un profesional o a tu gestoría), lo básico que conviene tener en cuenta en España es:</p>
+        <ul>
+            <li><strong>Pide solo lo necesario.</strong> Email y teléfono para gestionar la cita son razonables; no pidas más datos de los que usas.</li>
+            <li><strong>Úsalos para lo que se pidieron.</strong> Un recordatorio de una cita reservada es un mensaje de servicio, ligado a esa reserva. Una promoción, una oferta de Navidad o un boletín son otra cosa, y para eso necesitas el consentimiento del cliente.</li>
+            <li><strong>Informa de cómo tratas sus datos</strong> en el formulario de reserva, con un enlace a tu política de privacidad.</li>
+            <li><strong>Sé prudente en salud y psicología.</strong> No pongas en el mensaje el motivo de la cita ni el tipo de tratamiento si es sensible.</li>
+            <li><strong>Atiende a quien no quiera recibirlos</strong>: si alguien te pide que no le escribas, apúntalo y respétalo.</li>
+        </ul>
+
+        <h2>Cómo medir si el recordatorio funciona</h2>
+        <p>Automatizarlo no sirve de nada si no compruebas el resultado. Mide antes y después con un método simple:</p>
+        <ol>
+            <li><strong>Apunta las ausencias de un mes entero sin recordatorio automático</strong>: cuántas citas hubo y a cuántas no vino el cliente sin avisar.</li>
+            <li><strong>Activa el recordatorio y repite el recuento</strong> otro mes, con una carga de citas parecida.</li>
+            <li><strong>Compara dos cosas</strong>: las ausencias sin aviso y las cancelaciones con antelación. Si funciona, las primeras bajan y las segundas pueden subir un poco: no es un fallo, son huecos que ahora puedes volver a ocupar.</li>
+            <li><strong>Pon el dinero encima.</strong> Con la <a href="/herramientas/calculadora-citas-perdidas.html">calculadora de citas perdidas</a> ves cuánto te costaban las ausencias y cuánto has recuperado.</li>
+        </ol>
+        <p>Ten en cuenta que un mes puede no ser representativo (festivos, vacaciones, una mala racha de un cliente concreto). No esperes milagros: el recordatorio resuelve los olvidos, no a quien no piensa venir. Para esos casos mira el resto de medidas del artículo de no shows.</p>
+
+        <h2>Cómo lo hace StickyWork</h2>
+        <p>En StickyWork el recordatorio automático es por email y funciona así:</p>
+        <ul>
+            <li>Cada día a las <strong>10:00</strong> se envía un email a los clientes que tienen cita <strong>al día siguiente</strong>, con un botón para <strong>cancelar o cambiar la hora</strong>.</li>
+            <li>No se envía a citas canceladas, y si cambias la fecha o la hora de una cita, el recordatorio se vuelve a programar para la nueva.</li>
+            <li>Puedes <strong>activarlo o desactivarlo</strong> en <em>Configuración → Notificaciones → Recordatorios automáticos</em>.</li>
+            <li>Está incluido también en el plan <strong>Gratis</strong> (hasta 30 reservas al mes y 1 usuario, sin tarjeta). El Profesional cuesta 39 €/mes (25 €/mes para siempre para las 50 primeras plazas) y el Premium 79 €/mes; consulta los <a href="/planes.html">planes</a>.</li>
+            <li>Para WhatsApp, en el Dashboard hay un botón que <strong>abre el mensaje ya escrito</strong> con los datos de la cita; lo envías tú. <strong>No hay envío automático de WhatsApp ni de SMS.</strong></li>
+        </ul>
+        <p>Mira cómo funciona en tu sector: <a href="/reservas-online-peluquerias.html">peluquerías</a>, <a href="/reservas-online-nutricionistas.html">nutricionistas</a>, <a href="/reservas-online-psicologos.html">psicólogos</a> o <a href="/reservas-online-fisioterapeutas.html">fisioterapeutas</a>. Si estás comparando plataformas, tenemos las comparativas con <a href="/alternativa-booksy.html">Booksy</a> y <a href="/alternativa-fresha.html">Fresha</a>, y puedes ver todo funcionando en la <a href="/demo.html">demo</a>.</p>''', '2026-11-29'))
 
 for a in ARTICLES:
     urls.append(article(*a))
