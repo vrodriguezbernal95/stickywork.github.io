@@ -300,6 +300,9 @@ urls.append(sector(
     [('Nutricionistas', 'reservas-online-nutricionistas.html'), ('Fisioterapeutas', 'reservas-online-fisioterapeutas.html'), ('Psicólogos', 'reservas-online-psicologos.html')],
     extra='''
         <div class="seo-note">
+            <p><strong>¿Estás comparando programas?</strong> Lee <a href="/blog/programa-citas-peluqueria-gratis.html">programa de citas gratis para peluquerías: qué mirar antes de elegir</a>.</p>
+        </div>
+        <div class="seo-note">
             <p><strong>Premia a tus clientas habituales sin tarjetas de cartón.</strong> Con la <a href="/tarjeta-fidelizacion-digital.html">tarjeta de fidelización digital</a> decides, por ejemplo, que cada 6 visitas completadas la clienta tenga un corte gratis. Ella escanea tu QR, escribe su email o teléfono y ve cuántas visitas lleva; al llegar a la meta recibe un vale con código que tú entregas desde el panel. Está incluida en todos los planes, también el Gratis.</p>
         </div>'''))
 
@@ -823,7 +826,8 @@ ARTICLES.append(('llenar-agenda-navidad-peluquerias-estetica',
         </ol>
 
         <h2>Dónde encaja StickyWork</h2>
-        <p>Si quieres que tus clientes reserven solos, con recordatorio automático por email el día antes y una tarjeta de fidelización digital, puedes probarlo con el <strong>plan Gratis</strong> (hasta 30 reservas al mes, 1 usuario y sin tarjeta). Para un mes de mucho movimiento, el plan Profesional da reservas ilimitadas y 3 usuarios, y las 50 primeras plazas lo tienen a <strong>precio fundador: 25 €/mes para siempre</strong> (cuando se llenen las plazas, los nuevos pagarán 39 €/mes). Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías y centros de estética</a> o prueba la <a href="/demo.html">demo</a>.</p>'''))
+        <p>Si quieres que tus clientes reserven solos, con recordatorio automático por email el día antes y una tarjeta de fidelización digital, puedes probarlo con el <strong>plan Gratis</strong> (hasta 30 reservas al mes, 1 usuario y sin tarjeta). Para un mes de mucho movimiento, el plan Profesional da reservas ilimitadas y 3 usuarios, y las 50 primeras plazas lo tienen a <strong>precio fundador: 25 €/mes para siempre</strong> (cuando se llenen las plazas, los nuevos pagarán 39 €/mes). Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías y centros de estética</a> o prueba la <a href="/demo.html">demo</a>.</p>
+        <p>¿Aún no tienes programa de citas? Mira <a href="/blog/programa-citas-peluqueria-gratis.html">qué mirar al elegir un programa de citas gratis para peluquería</a> antes de empezar.</p>'''))
 
 ARTICLES.append(('sistema-reservas-gratis-fisioterapeutas',
   'Sistema de reservas gratis para fisioterapeutas | StickyWork',
@@ -885,8 +889,65 @@ ARTICLES.append(('sistema-reservas-gratis-fisioterapeutas',
         <h2>Qué ofrece StickyWork a una consulta de fisioterapia</h2>
         <p>StickyWork es un sistema de reservas pensado para negocios con cita previa, y tiene un plan <strong>Gratis</strong> sin tarjeta: hasta 30 reservas al mes y 1 usuario. Incluye la página de reservas con tus servicios (cada uno con su duración y precio), el email de confirmación y el recordatorio automático el día antes con botón para cancelar o cambiar la cita, la opción de repetir una cita (por ejemplo, semanal), mover una cita avisando al paciente y la exportación de tu lista de clientes a CSV.</p>
         <p>Lo que no hace: no envía WhatsApp ni SMS automáticos (el botón de WhatsApp abre el mensaje ya escrito y lo envías tú), no cobra online ni lleva historia clínica. Si tu consulta crece, el plan Profesional (reservas ilimitadas y 3 usuarios) cuesta 39 €/mes, y las 50 primeras plazas lo tienen a <strong>25 €/mes para siempre</strong>. Puedes verlo funcionando en la <a href="/demo.html">demo</a> y revisar todos los detalles en la página de <a href="/reservas-online-fisioterapeutas.html">reservas online para fisioterapeutas</a>.</p>
-        <p>¿Comparas con otras plataformas? Tenemos las comparativas con <a href="/alternativa-booksy.html">Booksy</a> y <a href="/alternativa-fresha.html">Fresha</a>.</p>''', '2026-11-29'))
+        <p>¿Tienes también una peluquería? Lee <a href="/blog/programa-citas-peluqueria-gratis.html">programa de citas gratis para peluquerías</a>. ¿Comparas con otras plataformas? Tenemos las comparativas con <a href="/alternativa-booksy.html">Booksy</a> y <a href="/alternativa-fresha.html">Fresha</a>.</p>''', '2026-11-29'))
 
+ARTICLES.append(('programa-citas-peluqueria-gratis',
+  'Programa de citas gratis para peluquería: guía | StickyWork',
+  'Qué debe tener un programa de citas gratis para tu peluquería o barbería, qué mirar en la letra pequeña del plan gratuito y cómo dejar la libreta en una tarde.',
+  'Programa de citas gratis para peluquerías: qué mirar antes de elegir',
+  '2026-11-29', 8, '''        <p>Si buscas un <strong>programa de citas para peluquería gratis</strong>, probablemente ahora mismo llevas la agenda en una libreta, en la cabeza o en los mensajes de WhatsApp. Funciona mientras seáis pocos, hasta que un día se solapan dos clientas o pasas la tarde contestando "¿tienes hueco el sábado?" con las manos llenas de tinte. Esta guía te cuenta qué necesita de verdad una peluquería o barbería pequeña, qué mirar en un plan gratuito antes de meter tus datos y cómo dar el cambio en una tarde. Sirve para elegir cualquier herramienta, también las que no son la nuestra.</p>
+
+        <h2>Qué necesita una peluquería de una agenda online</h2>
+        <p>Una app de citas para peluquería no es lo mismo que una agenda genérica. Tienes servicios de duración muy distinta (un corte de barba y un mechas no ocupan lo mismo), a veces varias personas trabajando a la vez y clientes que vuelven cada pocas semanas. Como mínimo, comprueba que cubre esto:</p>
+        <ul>
+            <li><strong>Servicios con su propia duración y precio.</strong> Si todo dura lo mismo, la agenda se llena de huecos imposibles o de citas que se pisan.</li>
+            <li><strong>Varias personas atendiendo a la vez.</strong> Que puedas indicar cuántas citas aceptas en la misma hora, y que cada persona del equipo pueda entrar al panel con su usuario.</li>
+            <li><strong>Reservas online desde un enlace o un QR</strong> que puedas poner en la bio de Instagram, en Google y en el cristal del local, sin que el cliente tenga que descargar nada ni crearse una cuenta.</li>
+            <li><strong>Recordatorio antes de la cita</strong>, con una forma fácil de cancelar o cambiar la hora.</li>
+            <li><strong>Ficha de clientes</strong> con nombre, teléfono y email, y un historial de sus visitas.</li>
+            <li><strong>Algo para que vuelvan</strong>: ver quién lleva tiempo sin pasar o una tarjeta de fidelización.</li>
+            <li><strong>Que funcione bien en el móvil</strong>, porque es desde donde reserva tu cliente y desde donde mirarás tú la agenda entre servicio y servicio.</li>
+        </ul>
+
+        <h2>Qué mirar en un plan gratuito: la letra pequeña</h2>
+        <p>Casi todos los programas de citas tienen algo gratis, pero "gratis" puede querer decir cosas muy distintas. Antes de volcar tu agenda, revisa estos puntos:</p>
+        <ol>
+            <li><strong>Límite de reservas al mes.</strong> Cuenta tus citas reales de un mes normal y de uno bueno (septiembre, Navidad). Un plan que se queda corto justo cuando más trabajas no te sirve.</li>
+            <li><strong>Límite de usuarios.</strong> Si sois dos o tres, mira cuántas personas pueden entrar al panel. Un plan de un solo usuario obliga a compartir la contraseña.</li>
+            <li><strong>Comisiones.</strong> Algunas plataformas cobran un porcentaje por cada cliente nuevo que llega por su marketplace o por cada cobro online. Pregunta si hay alguna comisión y cuándo se aplica. Lo explicamos con ejemplos en la comparativa de <a href="/alternativa-booksy.html">Booksy</a> y en la de <a href="/alternativa-fresha.html">Fresha</a>.</li>
+            <li><strong>Si el recordatorio está incluido.</strong> Es la función que más huecos evita. Si en el plan gratuito está bloqueada, la agenda gratis sale cara.</li>
+            <li><strong>La marca del programa en tus formularios y emails.</strong> Lo normal en un plan gratuito es que aparezca un enlace del proveedor. No es grave, pero que lo sepas antes y no cuando ya lo has compartido con tus clientes.</li>
+            <li><strong>Permanencia.</strong> Si pasas a un plan de pago, ¿puedes irte cuando quieras o hay un compromiso mínimo?</li>
+            <li><strong>Poder llevarte tus clientes.</strong> Tu lista de clientes es tuya. Comprueba que puedes exportarla; si no, cambiar de herramienta en el futuro será una pesadilla.</li>
+        </ol>
+
+        <h2>Errores típicos al elegir un programa de citas</h2>
+        <ul>
+            <li><strong>Elegir por el número de funciones.</strong> Cuantas más opciones, más tiempo configurando. Una peluquería pequeña necesita pocas cosas bien hechas.</li>
+            <li><strong>No probarlo como si fueras un cliente.</strong> Si la reserva te parece lenta o confusa desde tu móvil, a tus clientes les parecerá igual.</li>
+            <li><strong>Pensar solo en el precio de hoy.</strong> Mira qué pasa si tu equipo crece o si superas el límite gratuito: cuánto cuesta el siguiente plan y si el precio sube por cada persona.</li>
+            <li><strong>Esperar a tener todo perfecto para empezar.</strong> Con los servicios y el horario basta. El resto se ajusta sobre la marcha.</li>
+            <li><strong>Quitar el teléfono de golpe.</strong> Hay clientes que prefieren llamar, y está bien. La reserva online se suma, no sustituye.</li>
+            <li><strong>Olvidar los recordatorios.</strong> Muchas ausencias son simples olvidos. En la guía para <a href="/blog/como-reducir-citas-no-presentadas.html">evitar que los clientes no vengan a la cita</a> tienes más medidas, y en <a href="/blog/mensaje-recordatorio-cita-plantillas.html">recordatorio de cita: plantillas para copiar</a>, textos listos para peluquería.</li>
+        </ul>
+
+        <h2>Cómo pasar de la libreta y el WhatsApp a una agenda online en una tarde</h2>
+        <ol>
+            <li><strong>Apunta tus servicios</strong> con su duración real (incluye el tiempo de recoger y preparar) y su precio. Con seis u ocho servicios claros suele bastar.</li>
+            <li><strong>Define tu horario</strong> semanal, con el descanso del mediodía si lo tienes, y cuántas citas puedes atender a la vez.</li>
+            <li><strong>Pasa las citas de los próximos días</strong> a la agenda nueva. Las de dentro de dos meses pueden esperar a que el cliente las confirme o cambie.</li>
+            <li><strong>Haz una reserva de prueba</strong> desde tu móvil y revisa el email que recibe el cliente.</li>
+            <li><strong>Publica el enlace</strong> en Instagram, Google y WhatsApp. Aquí te explicamos cómo: <a href="/blog/boton-reservas-instagram-google-whatsapp.html">enlace de reservas en Instagram, Google y WhatsApp</a>.</li>
+            <li><strong>Imprime el QR</strong> y pégalo en el espejo o en el mostrador. Puedes hacerlo con el <a href="/herramientas/generador-qr-reservas.html">generador de QR para reservas</a>.</li>
+            <li><strong>Avisa a tus clientes habituales</strong> con un mensaje corto: "Ya puedes reservar tu cita online aquí, a cualquier hora".</li>
+        </ol>
+        <p>Si quieres saber cuánto te están costando hoy los huecos y las ausencias, la <a href="/herramientas/calculadora-citas-perdidas.html">calculadora de citas perdidas</a> te lo dice en un minuto. Y si te acercas a una época fuerte, tienes ideas en <a href="/blog/llenar-agenda-navidad-peluquerias-estetica.html">cómo llenar la agenda en Navidad</a>.</p>
+
+        <h2>Qué ofrece StickyWork a una peluquería (y qué no)</h2>
+        <p>StickyWork tiene un plan <strong>Gratis</strong> sin tarjeta: hasta 30 reservas al mes y 1 usuario. Incluye tu página de reservas con QR, servicios con su duración y precio, la ficha de clientes, el email de confirmación y el recordatorio el día antes con botón para cancelar o cambiar la cita, y la exportación de tu lista de clientes a CSV. A cambio, tu formulario y los emails llevan un pequeño enlace «Reservas con StickyWork». No cobramos comisiones por cliente ni por reserva, y en los planes de pago no hay permanencia.</p>
+        <p>Si en tu local trabajáis varias personas, puedes indicar cuántas citas aceptas a la vez en la misma hora y dar usuario de acceso al panel a tu equipo. El plan Profesional (reservas ilimitadas, 3 usuarios y sin la marca) cuesta 39 €/mes, y las 50 primeras plazas lo tienen a <strong>25 €/mes para siempre</strong> mientras mantengan el plan. El Premium, con hasta 10 usuarios, cuesta 79 €/mes. Los planes de pago tienen 7 días de prueba. Para que vuelvan, puedes montar una <a href="/tarjeta-fidelizacion-digital.html">tarjeta de fidelización digital</a> por visitas.</p>
+        <p>Lo que no hace, para que no te lleves sorpresas: no envía WhatsApp ni SMS automáticos (el botón de WhatsApp abre el mensaje ya escrito y lo envías tú; lo automático es el email), no cobra online ni señales, no tiene app nativa (se usa desde el navegador) y el cliente no elige con qué profesional reserva: las citas entran en una agenda común. Si lo que necesitas es que cada clienta escoja a su peluquera, o cobrar por adelantado, quizá te encaje mejor otra herramienta.</p>
+        <p>Puedes verlo funcionando en la <a href="/demo.html">demo</a> y ver todos los detalles en la página de <a href="/reservas-online-peluquerias.html">reservas online para peluquerías</a>.</p>''', '2026-11-29'))
 
 for a in ARTICLES:
     urls.append(article(*a))
