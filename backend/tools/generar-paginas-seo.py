@@ -634,7 +634,8 @@ ARTICLES.append(('como-reducir-citas-no-presentadas',
                 <li>En cada reserva hay un <strong>botón de WhatsApp</strong> que abre el mensaje ya escrito; lo envías tú con un toque (el envío automático es solo por email).</li>
             </ul>
         </div>
-        <p>¿Tienes un negocio concreto? Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías</a>, <a href="/reservas-online-nutricionistas.html">nutricionistas</a>, <a href="/reservas-online-psicologos.html">psicólogos</a> o <a href="/reservas-online-fisioterapeutas.html">fisioterapeutas</a>.</p>''', '2026-11-24'))
+        <p>¿Tienes un negocio concreto? Mira cómo funciona para <a href="/reservas-online-peluquerias.html">peluquerías</a>, <a href="/reservas-online-nutricionistas.html">nutricionistas</a>, <a href="/reservas-online-psicologos.html">psicólogos</a> o <a href="/reservas-online-fisioterapeutas.html">fisioterapeutas</a>.</p>
+        <p>¿Se acerca diciembre? Tienes más ideas en la guía <a href="/blog/llenar-agenda-navidad-peluquerias-estetica.html">cómo llenar la agenda en Navidad</a>.</p>''', '2026-11-24'))
 
 ARTICLES.append(('mensaje-recordatorio-cita-plantillas',
   'Recordatorio de cita: plantillas de mensaje para copiar | StickyWork',
@@ -710,7 +711,8 @@ ARTICLES.append(('mensaje-recordatorio-cita-plantillas',
 
         <h2>Cómo automatizarlo con StickyWork</h2>
         <p>Si no quieres estar pendiente de enviar mensajes uno a uno, StickyWork manda cada mañana un <strong>recordatorio automático por email</strong> a los clientes que tienen cita al día siguiente, con un botón para cancelar o cambiar la hora. Además, cada reserva tiene un botón de WhatsApp que abre el mensaje ya escrito con los datos de la cita; <strong>lo envías tú</strong> pulsando enviar, porque los WhatsApp y los SMS no se mandan automáticamente. Puedes ver cómo se ve en la <a href="/demo.html">demo</a>.</p>
-        <p>Y si quieres ir más allá del recordatorio, lee nuestra guía para <a href="/blog/como-reducir-citas-no-presentadas.html">reducir los no shows</a>: política de cancelación, confirmación y cómo rellenar huecos.</p>'''))
+        <p>Y si quieres ir más allá del recordatorio, lee nuestra guía para <a href="/blog/como-reducir-citas-no-presentadas.html">reducir los no shows</a>: política de cancelación, confirmación y cómo rellenar huecos.</p>
+        <p>¿Se acerca diciembre? Tienes más ideas en la guía <a href="/blog/llenar-agenda-navidad-peluquerias-estetica.html">cómo llenar la agenda en Navidad</a>.</p>'''))
 
 ARTICLES.append(('boton-reservas-instagram-google-whatsapp',
   'Cómo poner un enlace de reservas en Instagram, Google y WhatsApp | StickyWork',
