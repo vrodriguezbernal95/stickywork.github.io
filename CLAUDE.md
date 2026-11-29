@@ -45,6 +45,7 @@ Plataforma de reservas online para pymes con cita previa (peluquerías, estétic
 - MySQL local (Mac) y `.env` con credenciales locales. Arrancar: `npm start` (puerto 3000). Para no enviar emails reales, arrancar con las credenciales de email vacías.
 - Pruebas: llamadas con `curl` a la API y capturas con Chrome headless de las páginas tocadas (escritorio y 390 px de ancho).
 - Antes de subir cambios grandes o de seguridad/pagos: agente `revisor`. Tras cambiar textos visibles: agente `guardian-textos`.
+- **Mantener este archivo al día**: el `revisor` comprueba en cada revisión si los cambios obligan a tocar `CLAUDE.md` y dice qué línea cambiar; aplicarlo en el mismo commit.
 
 ## Agentes (`.claude/agents/`)
 `captador` (tandas de captación), `revisor` (revisa antes de subir), `guardian-textos` (promesas falsas y ayuda), `redactor-seo` (blog y páginas SEO con el generador).

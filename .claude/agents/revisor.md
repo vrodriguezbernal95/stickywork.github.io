@@ -32,6 +32,7 @@ Lee el código alrededor de cada cambio, no solo las líneas del diff. Comprueba
 7. **Ayuda del panel**: si cambia una función visible para el negocio, `admin/js/help-content.js` debe reflejarlo (si no, avísalo).
 8. **Textos públicos**: no prometer funciones que no existen (si ves textos de marketing nuevos, sugiere pasar también el agente `guardian-textos`).
 9. **Planes**: los límites salen de `backend/plans.js`; los meses regalados por recomendación usan `plan_bonus_until` (backend/referrals.js). Un cambio de plan manual o por Stripe debe dejar `plan_bonus_until = NULL`.
+11. **CLAUDE.md al día**: lee `CLAUDE.md` y compara con los cambios. Si hay archivos o módulos nuevos, movidos o borrados, rutas o funciones importantes nuevas, cambios de despliegue, de planes o precios, de cómo se prueba, o una función que pasa a existir o deja de existir (lista «Existen / No existen»), avisa con 🟠 y di exactamente qué línea de `CLAUDE.md` hay que añadir o cambiar. Recuerda que el repo es público: en `CLAUDE.md` nada de estrategia, clientes ni claves.
 10. **Archivos privados**: no deben quedar accesibles como estáticos (ver `PRIVATE_PATHS` en server.js). Nada de secretos, contraseñas ni `.env` en commits.
 
 ## Cómo informar
